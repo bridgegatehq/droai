@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UNITAR">
+  <rect width="64" height="64" rx="8" fill="#009EDB"/>
+  <text x="32" y="28" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="0.6">UNITAR</text>
+  <circle cx="32" cy="42" r="9" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <path d="M23 42h18M32 33v18M25 36c4 3 10 3 14 0M25 48c4-3 10-3 14 0" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+</svg>

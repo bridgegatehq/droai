@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" fill="none">
+  <rect width="160" height="120" rx="6" fill="#006eb5"/>
+  <!-- Dividing white grid lines -->
+  <line x1="80" y1="10" x2="80" y2="110" stroke="#ffffff" stroke-width="2.5"/>
+  <line x1="10" y1="60" x2="150" y2="60" stroke="#ffffff" stroke-width="2.5"/>
+  <!-- UN Emblem in top-left quarter -->
+  <g transform="translate(45, 35) scale(0.68)" stroke="#ffffff" stroke-width="1.8" fill="none">
+    <circle cx="0" cy="0" r="26" />
+    <circle cx="0" cy="0" r="18" />
+    <circle cx="0" cy="0" r="9" />
+    <line x1="0" y1="-26" x2="0" y2="26" />
+    <line x1="-26" y1="0" x2="26" y2="0" />
+    <line x1="-18.4" y1="-18.4" x2="18.4" y2="18.4" />
+    <line x1="-18.4" y1="18.4" x2="18.4" y2="-18.4" />
+    <!-- Olive branches -->
+    <path d="M-28,14 C-24,-6 -14,-22 0,-26 C14,-22 24,-6 28,14" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-25,18 C-21,0 -12,-16 0,-20 C12,-16 21,0 25,18" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <!-- Text in other 3 quarters -->
+  <text x="115" y="46" text-anchor="middle" fill="#ffffff" font-family="'Inter', -apple-system, sans-serif" font-size="32" font-weight="700">UN</text>
+  <text x="45" y="97" text-anchor="middle" fill="#ffffff" font-family="'Inter', -apple-system, sans-serif" font-size="32" font-weight="700">D</text>
+  <text x="115" y="97" text-anchor="middle" fill="#ffffff" font-family="'Inter', -apple-system, sans-serif" font-size="32" font-weight="700">P</text>
+</svg>
